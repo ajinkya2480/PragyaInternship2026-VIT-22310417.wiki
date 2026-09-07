@@ -3,6 +3,8 @@
 | Log Date | Work done |
 | -------- | --------- |
 | Date: Time | notes of task done |
+| 7/9/2026 |make a ppt of intership review |
+| 6/9/2026 |Maked clickble website using loveable |
 | 5/9/2026 | complete report on flutter |
 | 4/9/2026 | Learning about flutter |
 | 3/9/2026 | completed report of pwa and start flutter |
