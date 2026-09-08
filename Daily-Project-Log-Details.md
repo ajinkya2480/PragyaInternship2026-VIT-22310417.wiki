@@ -8,7 +8,7 @@
 
 | Date & Time | Notes of Task Done |
 |---|---|
-|** Start Time  6:00 PM, End Time         | Work Done
+|** Start Time  6:00 PM, End Time  | Work Done
 - Researched project journaling practices.
 - Studied different project documentation formats.
 - Identified important elements that should be included
