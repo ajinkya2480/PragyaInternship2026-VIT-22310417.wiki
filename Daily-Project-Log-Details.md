@@ -6,7 +6,6 @@
 
 # Project Activity Log
 
-| **08 September 2026** | Drafted the **Abstract, Introduction, Objectives, Importance, Good Practices, Benefits, Challenges, and Conclusion** sections for the project paper on **Good Practices of Project Journaling**. |
 | **08 September 2026 – 10:00 AM** | Researched **Good Practices of Project Journaling** to improve project documentation and GitHub Wiki maintenance. **References:** [Journaling: A Learning Tool for Project Management Training and Team-Building](https://www.pmi.org/learning/library/journaling-learning-improving-team-performance-2004), [About Wikis – GitHub Docs](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis), [Documenting Your Project with Wikis – GitHub Docs](https://docs.github.com/en/communities/documenting-your-project-with-wikis), [Project Management Collaboration Tools](https://www.pmi.org/learning/library/project-management-collaboration-tools-virtual-7040) |
 | **07 September 2026** | Created a **PowerPoint presentation for the internship review**. |
 | **06 September 2026** | Created a **clickable website using Lovable**. |
