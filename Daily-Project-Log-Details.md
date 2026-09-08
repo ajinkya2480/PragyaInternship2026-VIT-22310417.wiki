@@ -8,7 +8,7 @@
 
 | Date & Time | Notes of Task Done |
 |---|---|
-| **08 September 2026 - Start Time 2:00 PM** | Drafted the **Abstract, Introduction, Objectives, Importance, Good Practices, Benefits, Challenges, and Conclusion** sections for the project paper on **Good Practices of Project Journaling**. |
+| **08 September 2026 - Start Time 2:00 PM, End Time 4:00** | Drafted the **Abstract, Introduction, Objectives, Importance, Good Practices, Benefits, Challenges, and Conclusion** sections for the project paper on **Good Practices of Project Journaling**. |
 | **08 September 2026 – Start Time 10:00 AM , End Time 1 PM** | Researched **Good Practices of Project Journaling** to improve project documentation and GitHub Wiki maintenance. **References:** [Journaling: A Learning Tool for Project Management Training and Team-Building](https://www.pmi.org/learning/library/journaling-learning-improving-team-performance-2004), [About Wikis – GitHub Docs](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis), [Documenting Your Project with Wikis – GitHub Docs](https://docs.github.com/en/communities/documenting-your-project-with-wikis), [Project Management Collaboration Tools](https://www.pmi.org/learning/library/project-management-collaboration-tools-virtual-7040) |
 | **07 September 2026 Start Time 10:00, End Time 2:00 PM ** | Created a **PowerPoint presentation for the internship review**. |
 | **06 September 2026** | Created a **clickable website using Lovable**. |
