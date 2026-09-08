@@ -13,7 +13,7 @@
 | ** Start Time 2:00 PM, End Time 4:00** | Drafted the **Abstract, Introduction, Objectives, Importance, Good Practices, Benefits, Challenges, and Conclusion** sections for the project paper on **Good Practices of Project Journaling**. |
 | **08 September 2026 – Start Time 10:00 AM , End Time 1 PM** | Researched **Good Practices of Project Journaling** to improve project documentation and GitHub Wiki maintenance. **References:** [Journaling: A Learning Tool for Project Management Training and Team-Building](https://www.pmi.org/learning/library/journaling-learning-improving-team-performance-2004), [About Wikis – GitHub Docs](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis), [Documenting Your Project with Wikis – GitHub Docs](https://docs.github.com/en/communities/documenting-your-project-with-wikis), [Project Management Collaboration Tools](https://www.pmi.org/learning/library/project-management-collaboration-tools-virtual-7040) |
 | **07 September 2026 Start Time 10:00, End Time 2:00 PM ** | Created a **PowerPoint presentation for the internship review**. |
-| **06 September 2026** | Created a **clickable website using Lovable**. |
+| **06 September 2026** | Created a **clickable website using Lovable**. https://lovable.dev/preview/197dyK6z0YYo9H84yzF4JSGB4xZXOA02 |
 | **05 September 2026 Start Time 11:00, End Time 5:00 PM ** | Completed the **Flutter report**. |
 | **04 September 2026 Start Time 10:00 AM, 5:00 PM ** | Learned about **Flutter** and its framework and development process. https://www.youtube.com/watch?v=92h2XcvZ-vM|
 | **03 September 2026 Start Time 10:00 AM, End Time 5:00 PM ** | Completed the **PWA report** and started learning **Flutter**. https://www.youtube.com/watch?v=92h2XcvZ-vM|
