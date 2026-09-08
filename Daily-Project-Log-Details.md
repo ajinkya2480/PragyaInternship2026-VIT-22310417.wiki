@@ -16,7 +16,7 @@
 | **04 September 2026** | Learned about **Flutter** and its framework and development process. |
 | **03 September 2026** | Completed the **PWA report** and started learning **Flutter**. |
 | **02 September 2026** | Worked on the **Progressive Web Application (PWA) report**. |
-| **01 September 2026** | Studied **React Progressive Web Applications (PWA)**. |
+| **01 September 2026 Start Time 9:00 AM End Time 4:00 PM  ** | Studied **React Progressive Web Applications (PWA)**. https://www.youtube.com/watch?v=XncngGHXAOM&list=PL8p2I9GklV44pmaVnDH2-rl_0Mhs5AHW2|
 | **29 August 2026 Start Time 12:00 PM End Time 4:00 PM** | Learned about **Docker** and its use in application development. https://www.youtube.com/watch?v=exmSJpJvIPs |
 | **28 August 2026 Start Time 9:00 AM, End Time 5:00 PM** | Learned about **PostgreSQL** and explored **Claude** as an AI-assisted development tool. https://www.youtube.com/watch?v=cnzka7kF5Zk |
 | **27 August 2026 Start Time 10:00 AM, End Time 5:30 PM** | Learned about **React and FastAPI** and their use in web application development. https://www.youtube.com/watch?v=fxRCoEUmq8s |
