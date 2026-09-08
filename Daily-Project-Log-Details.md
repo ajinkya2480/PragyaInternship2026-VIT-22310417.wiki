@@ -4,21 +4,19 @@
 * where you remember earlier dates, work and time stamps update 
 * put reference url / websites / youtube videos you used for learning in work done notes 
 
-| Date: Time | notes of task done |
-|08 September 202610 AM |Researched **Good Practices of Project Journaling** to improve project documentation and GitHub Wiki maintenance|
-| Title | Link |
-| Journaling: A Learning Tool for Project Management Training and Team-Building | https://www.pmi.org/learning/library/journaling-learning-improving-team-performance-2004 |
-| About Wikis – GitHub Docs | https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis |
-| Documenting Your Project with Wikis – GitHub Docs | https://docs.github.com/en/communities/documenting-your-project-with-wikis |
-| Project Management Collaboration Tools (Wikis & Knowledge Management) | https://www.pmi.org/learning/library/project-management-collaboration-tools-virtual-7040 |
-| 7/9/2026 |make a ppt of intership review |
-| 6/9/2026 |Maked clickble website using loveable |
-| 5/9/2026 | complete report on flutter |
-| 4/9/2026 | Learning about flutter |
-| 3/9/2026 | completed report of pwa and start flutter |
-| 2/9/2026 | Making report on pwa |
-| 1/9/2026 | study about react PWA |
-| 29/8/2026 | Learning about docker |
-| 28/8/2026 | Learning about postgres claude |
-| 27/8/2026 | Learning about react fastapi |
-| 26/8/2026 | Making Wiki Pages and installation |
+# Project Activity Log
+
+| Date & Time | Notes of Task Done |
+|---|---|
+| **08 September 2026 – 10:00 AM** | Researched **Good Practices of Project Journaling** to improve project documentation and GitHub Wiki maintenance. **References:** [Journaling: A Learning Tool for Project Management Training and Team-Building](https://www.pmi.org/learning/library/journaling-learning-improving-team-performance-2004), [About Wikis – GitHub Docs](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis), [Documenting Your Project with Wikis – GitHub Docs](https://docs.github.com/en/communities/documenting-your-project-with-wikis), [Project Management Collaboration Tools](https://www.pmi.org/learning/library/project-management-collaboration-tools-virtual-7040) |
+| **07 September 2026** | Created a **PowerPoint presentation for the internship review**. |
+| **06 September 2026** | Created a **clickable website using Lovable**. |
+| **05 September 2026** | Completed the **Flutter report**. |
+| **04 September 2026** | Learned about **Flutter** and its framework and development process. |
+| **03 September 2026** | Completed the **PWA report** and started learning **Flutter**. |
+| **02 September 2026** | Worked on the **Progressive Web Application (PWA) report**. |
+| **01 September 2026** | Studied **React Progressive Web Applications (PWA)**. |
+| **29 August 2026** | Learned about **Docker** and its use in application development. |
+| **28 August 2026** | Learned about **PostgreSQL** and explored **Claude** as an AI-assisted development tool. |
+| **27 August 2026** | Learned about **React and FastAPI** and their use in web application development. |
+| **26 August 2026** | Created **GitHub Wiki pages** and completed the required software and tool installations. |
