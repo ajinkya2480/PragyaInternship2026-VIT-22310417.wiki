@@ -1,4 +1,8 @@
-
+***ACTIONS FOR AJINKYA FROM SHRIDHAR***
+* update the time stamps right only dates
+* Start putting the timestamped notes in table 4 to 5 times a day, latest note at top 
+* where you remember earlier dates, work and time stamps update 
+* put reference url / websites / youtube videos you used for learning in work done notes 
 
 | Log Date | Work done |
 | -------- | --------- |
