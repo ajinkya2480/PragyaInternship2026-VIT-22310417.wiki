@@ -5,7 +5,7 @@
 * put reference url / websites / youtube videos you used for learning in work done notes 
 
 | Date: Time | notes of task done |
-|08 September 2026|10 AM |Researched **Good Practices of Project Journaling** to improve project documentation and GitHub Wiki maintenance|
+|08 September 202610 AM |Researched **Good Practices of Project Journaling** to improve project documentation and GitHub Wiki maintenance|
 | Title | Link |
 | Journaling: A Learning Tool for Project Management Training and Team-Building | https://www.pmi.org/learning/library/journaling-learning-improving-team-performance-2004 |
 | About Wikis – GitHub Docs | https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis |
