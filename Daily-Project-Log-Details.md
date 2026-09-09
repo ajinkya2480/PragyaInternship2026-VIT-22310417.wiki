@@ -1,7 +1,6 @@
 ***ACTIONS FOR AJINKYA FROM SHRIDHAR***
-* Start putting the timestamped notes in table
-* Where you remember earlier dates, work and time stamps update
-* Put reference URL / websites / YouTube videos you used for learning in work done notes
+* Change formating to match Sayli's wiki page
+* Please observe the changed 
 
 | Logging Date | Time | Work done | References |
 | --- | --- | --- | --- |
