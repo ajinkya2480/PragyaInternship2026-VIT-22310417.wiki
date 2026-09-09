@@ -4,7 +4,7 @@
 
 | Logging Date | Time | Work done | References |
 | --- | --- | --- | --- |
-| 09-SEP-2026 | 10:00 AM -  |Started creating User Personas for the Doctor App, focusing on Patient and Doctor categories.|-|
+| 09-SEP-2026 | 10:00 AM - 12:30 PM |Started creating User Personas for the Doctor App, focusing on Patient and Doctor categories.|-|
 | 08-SEP-2026 | 5:00 PM - 6:00 PM |Tools and Technologies Used in Good Practices of Project Journaling |https://chatgpt.com/share/6a9fe60f-f654-83ee-acbe-979e9cedc709 |
 | 08-SEP-2026 | 3:00 PM - 5:00 PM | Drafted the **Abstract, Introduction, Objectives, Importance, Good Practices, Benefits, Challenges, and Conclusion** sections for the project paper on **Good Practices of Project Journaling**. |
 | 08-SEP-2026 | 10:00 PM - 2:00 PM | Researched Good Practices of Project Journaling to improve project documentation and GitHub Wiki maintenance. | [Journaling: A Learning Tool for Project Management Training and Team-Building](https://www.pmi.org/learning/library/journaling-learning-improving-team-performance-2004), [About Wikis – GitHub Docs](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis), [Documenting Your Project with Wikis – GitHub Docs](https://docs.github.com/en/communities/documenting-your-project-with-wikis), [Project Management Collaboration Tools](https://www.pmi.org/learning/library/project-management-collaboration-tools-virtual-7040)|
