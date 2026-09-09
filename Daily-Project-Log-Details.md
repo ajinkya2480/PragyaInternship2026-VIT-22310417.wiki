@@ -4,7 +4,7 @@
 
 | Logging Date | Time | Work done | References |
 | --- | --- | --- | --- |
-| 09-SEP-2026 | 1:00 PM - | studied the difference between UX User Persona and Behaviour Archetype in Psychology using Google Gemini.|https://ux.stackexchange.com/questions/54721/differences-between-personas-and-archetypes|
+| 09-SEP-2026 | 1:00 PM -5:00 PM| studied the difference between UX User Persona and Behaviour Archetype in Psychology using Google Gemini.|https://ux.stackexchange.com/questions/54721/differences-between-personas-and-archetypes|
 | 09-SEP-2026 | 10:00 AM - 12:30 PM |Started creating User Personas for the Doctor App, focusing on Patient and Doctor categories.|-|
 | 08-SEP-2026 | 5:00 PM - 6:00 PM |Tools and Technologies Used in Good Practices of Project Journaling |https://chatgpt.com/share/6a9fe60f-f654-83ee-acbe-979e9cedc709 |
 | 08-SEP-2026 | 3:00 PM - 5:00 PM | Drafted the **Abstract, Introduction, Objectives, Importance, Good Practices, Benefits, Challenges, and Conclusion** sections for the project paper on **Good Practices of Project Journaling**. |
