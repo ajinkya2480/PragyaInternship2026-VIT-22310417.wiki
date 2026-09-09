@@ -13,6 +13,6 @@
 | 29-AUG-2026 | 10:00 AM - 12:00 PM | Learned the basics of PostgreSQL, including relational databases, tables, keys, and data organization. | [PostgreSQL - Wikipedia](https://en.wikipedia.org/wiki/PostgreSQL) |
 | 28-AUG-2026 | 2:00 PM - 4:00 PM | Learned the fundamentals of Docker, including containers, images, Dockerfiles, and containerization. | [Docker - Wikipedia](https://en.wikipedia.org/wiki/Docker_(software)) |
 | 27-AUG-2026 | 10:00 AM - 12:00 PM | Familiarized myself with React and learned its basic concepts and role in frontend development. | [React - Wikipedia](https://en.wikipedia.org/wiki/React_(software)) |
-| 26-AUG-2026 | 00:00 | Prepared and published my resume on the GitHub Wiki. | — |
-| 25-AUG-2026 | 3:30 PM - 6:00 PM | Researched 10 ethical hacking certification and training providers and documented their course details, fees, and duration. | [Ethical Hacking - Wikipedia](https://en.wikipedia.org/wiki/Certified_Ethical_Hacker) |
-| 24-AUG-2026 | 4:00 PM - 5:30 PM | Created a GitHub account, created a public repository, and learned how to create and manage GitHub Wiki pages. | Did it using help of ChatGPT |
+| 28-AUG-2026 | 00:00 | Prepared and published my resume on the GitHub Wiki. | — |
+| 27-AUG-2026 | 10:00 PM - 2:00 PM | Researched 10 ethical hacking certification and training providers and documented their course details, fees, and duration. | [[Ethical Hacking - Wikipedia](https://en.wikipedia.org/wiki/Certified_Ethical_Hacker)](https://www.netacad.com/courses/ethical-hacker?courseLang=en-US),https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/ |
+| 26-AUG-2026 | 12:00 PM - 2:30 PM | Created a GitHub account, created a public repository, and learned how to create and manage GitHub Wiki pages. | [Did it using help of ChatGPT](https://github.com/ajinkya2480/PragyaInternship2026-VIT-22310417.git) |
