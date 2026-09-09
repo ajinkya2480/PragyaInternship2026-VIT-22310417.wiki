@@ -8,6 +8,7 @@
 
 | Date & Time | Notes of Task Done |
 |---|---|
+| **09 September 2026- Start Time 10:00 AM | Started creating **User Personas** for the Doctor App, focusing on **Patient and Doctor categories**. 
 |** Start Time  6:00 PM, End Time 7:00 PM  | Work Done -  Researched project journaling practices, Studied different project documentation formats, Reviewed the use of GitHub Wiki and Markdown for documentation, Identified important elements that should be includedin a project log. |
 | ** Start Time 4:00 PM, End Time 5:30 PM **| Tools and Technologies used in **Good Practices of Project Journaling**.https://chatgpt.com/share/6a9fe60f-f654-83ee-acbe-979e9cedc709 |
 | ** Start Time 2:00 PM, End Time 4:00** | Drafted the **Abstract, Introduction, Objectives, Importance, Good Practices, Benefits, Challenges, and Conclusion** sections for the project paper on **Good Practices of Project Journaling**. |
