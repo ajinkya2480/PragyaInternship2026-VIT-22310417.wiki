@@ -4,7 +4,7 @@
 
 | **Logging Date** | **Time** | **Work done** | **References** |
 |---|---|---|---|
-| **10-SEP-2026** | 3:30 PM - 6:30 PM | Application of User Personas and Behavioural Archetypes in UX Design and a Doctor App | **Google Gemini – User Persona and Behavioural Archetype** |
+| **10-SEP-2026** | 3:30 PM - 6:30 PM | Application of User Personas and Behavioural Archetypes in UX Design and a Doctor App |  [Google Gemini - Persona & Behavioural Archetype](https://share.gemini.google/0luoJ3tWQwOZ) |
 | **10-SEP-2026** | 10:00 AM - 3:00 PM | Researched **User Personas vs Behavioural Archetypes**, focusing on their differences and purpose. | [NN/g - Personas](https://www.nngroup.com/topic/personas/?asset=publications&utm_source=chatgpt.com) |
 | **09-SEP-2026** | 1:00 PM - 5:00 PM | Studied the difference between **UX User Persona and Behavioural Archetype in Psychology** using Google Gemini. | [UX Stack Exchange - Personas vs Archetypes](https://ux.stackexchange.com/questions/54721/differences-between-personas-and-archetypes) |
 | **09-SEP-2026** | 10:00 AM - 12:30 PM | Started creating **User Personas for the Doctor App**, focusing on Patient and Doctor categories. | - |
