@@ -1,6 +1,7 @@
 ***ACTIONS FOR AJINKYA FROM SHRIDHAR***
 * Change formating to match Sayli's wiki page
 * Please observe the changed 
+* in Sayli table the url is seen as title only, hence table is rendered better pls make similar change
 
 | Logging Date | Time | Work done | References |
 | --- | --- | --- | --- |
