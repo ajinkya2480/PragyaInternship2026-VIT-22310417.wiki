@@ -1,7 +1,6 @@
 ***ACTIONS FOR AJINKYA FROM SHRIDHAR***
-* Change formating to match Sayli's wiki page
-* Please observe the changed 
-* in Sayli table the url is seen as title only, hence table is rendered better pls make similar change
+* Study some blogs on what to/ how to Survey for products
+* Happy to see you have done specific actions
 
 | **Logging Date** | **Time** | **Work done** | **References** |
 |---|---|---|---|
