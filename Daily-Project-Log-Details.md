@@ -1,7 +1,7 @@
 ***ACTIONS FOR AJINKYA FROM SHRIDHAR***
 * Study some blogs on what to/ how to Survey for products
 * Happy to see you have done specific actions
-* the persona I see need to be grounded in Rural or Semi urban towns of Maharashtra (INDIA), reference to persona in url [Google Gemini - Persona & Behavioural Archetype](https://share.gemini.google/0luoJ3tWQwOZ) 
+* the persona I see needs, to be grounded in Rural or Semi urban towns of Maharashtra (INDIA) like your home town, reference to persona in url [Google Gemini - Persona & Behavioural Archetype](https://share.gemini.google/0luoJ3tWQwOZ) 
 
 | **Logging Date** | **Time** | **Work done** | **References** |
 |---|---|---|---|
