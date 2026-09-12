@@ -5,7 +5,6 @@
 
 | **Logging Date** | **Time** | **Work done** | **References** |
 |---|---|---|---|
-| Date & Time | Notes of Task Done |
 | 12-SEP-2026 | 12:00 PM | Started preparing **survey questions for the Doctor App**, focusing on **Patient and Doctor categories**. Identified questions related to user needs, problems, appointment booking, app features, and expectations. |-|
 | **11-SEP-2026** | 4:00 PM - 6:30 PM | Started studying Product Surveys to understand how to collect user needs, problems, behaviours, feature preferences, and feedback for the Doctor App.| [Best Practices for Survey Research – AAPOR](https://aapor.org/standards-and-ethics/best-practices/)|
 | **11-SEP-2026** | 11:00 AM - 3:00 PM | Studied blogs on **product and user surveys** to understand how to design surveys for the **Doctor App**|https://www.questionpro.com/blog/product-survey/ |[Pr|
