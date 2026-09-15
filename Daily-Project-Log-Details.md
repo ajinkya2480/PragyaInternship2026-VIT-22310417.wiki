@@ -5,7 +5,7 @@
 
 | **Logging Date** | **Time** | **Work done** | **References** |
 |---|---|---|---|
-| **15-SEP-2026** | 1:00 PM - | Prepared **key patient survey questions** for the Doctor App based on the patient persona. The questions focus on healthcare access, doctor selection, appointment booking, pain points, technology usage, preferred language, medical records, trust factors, and expected app features. |-|
+| **15-SEP-2026** | 1:00 PM - | Prepared **key patient survey questions** for the Doctor App based on the patient persona. The questions focus on healthcare access, doctor selection, appointment booking, pain points, technology usage, preferred language, medical records, trust factors, and expected app features. |[Patient Survey – Google Form](https://forms.gle/Lexq5UUkosPFBWS87)|
 | 12-SEP-2026 | 12:00 PM - 6:00 PM| Started preparing **survey questions for the Doctor App**, focusing on **Patient and Doctor categories**. Identified questions related to user needs, problems, appointment booking, app features, and expectations. |[ChatGPT Research Discussion](https://chatgpt.com/share/6aa9050e-25d0-83e8-9a6a-c6481122a8e8)|
 | **11-SEP-2026** | 4:00 PM - 6:30 PM | Started studying Product Surveys to understand how to collect user needs, problems, behaviours, feature preferences, and feedback for the Doctor App.| [Best Practices for Survey Research – AAPOR](https://aapor.org/standards-and-ethics/best-practices/)|
 | **11-SEP-2026** | 11:00 AM - 3:00 PM | Studied blogs on **product and user surveys** to understand how to design surveys for the **Doctor App**|https://www.questionpro.com/blog/product-survey/ |[Pr|
