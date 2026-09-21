@@ -5,6 +5,7 @@
 
 | **Logging Date** | **Time** | **Work done** | **References** |
 |---|---|---|---|
+| 21-SEP-2026 | 2:00 PM - 5:00 PM |Started **conducting patient surveys** for the Doctor App. Collecting  responses from patients to understand their healthcare experiences, problems in accessing doctors, appointment preferences, language preferences, medical record management, and expectations from the Doctor App. |-|
 | 19-SEP-2026 | 2:00 PM - 5:00 PM | Began collecting responses from doctors to understand their needs, challenges, appointment management process, patient record management, and expectations from the Doctor App. |[Doctor Survey – Google Form](https://forms.gle/XwnBhnMr2KmsfZRm6) |
 | 18-SEP-2026 | 1:00 PM - 5:00 PM |Explored **Obsidian**, a Markdown-based note-taking and knowledge-management tool, to understand its use for project journaling, organizing research, linking related topics, and maintaining structured project documentation. |[Obsidian – Project Documentation & Knowledge Management](https://obsidian.md/)| 
 | 16-SEP- 2026| 1:00 PM - 5:00 PM | Designed survey questions based on the **Doctor Persona** to understand doctors' needs, workflow, and challenges. The survey focuses on doctor profile, appointment management, patient records, online consultation, communication, administrative workload, and required features for the Doctor App. |[Doctor Survey – Google Form](https://forms.gle/XwnBhnMr2KmsfZRm6)|
