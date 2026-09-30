@@ -5,6 +5,7 @@
 
 | **Logging Date** | **Time** | **Work done** | **References** |
 |---|---|---|---|
+| 22-SEP-2026 | 1:00 PM - 5:00 PM |Explored the Ramanujan Machine to understand how AI and computational methods can be used to discover new mathematical formulas, patterns, and conjectures. | [Ramanujan Machine – Generating New Mathematical Conjectures](https://phys.org/news/2021-02-ramanujan-machine-conjecture-mathematical-conjectures.html) |
 | 21-SEP-2026 | 2:00 PM - 5:00 PM |Started **conducting patient surveys** for the Doctor App. Collecting  responses from patients to understand their healthcare experiences, problems in accessing doctors, appointment preferences, language preferences, medical record management, and expectations from the Doctor App. |-|
 | 19-SEP-2026 | 2:00 PM - 5:00 PM | Began collecting responses from doctors to understand their needs, challenges, appointment management process, patient record management, and expectations from the Doctor App. |[Doctor Survey – Google Form](https://forms.gle/XwnBhnMr2KmsfZRm6) |
 | 18-SEP-2026 | 1:00 PM - 5:00 PM |Explored **Obsidian**, a Markdown-based note-taking and knowledge-management tool, to understand its use for project journaling, organizing research, linking related topics, and maintaining structured project documentation. |[Obsidian – Project Documentation & Knowledge Management](https://obsidian.md/)| 
