@@ -1,6 +1,7 @@
 ***ACTIONS FOR AJINKYA FROM SHRIDHAR***
 * Good
 * Watch https://youtu.be/eB4bJqDzsU8, make notes
+* check sigrid cerf contributions 
 
 
 | **Logging Date** | **Time** | **Work done** | **References** |
