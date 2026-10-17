@@ -6,7 +6,8 @@
 
 | **Logging Date** | **Time** | **Work done** | **References** |
 |---|---|---|---|
-|16-OCT-2026 | 1:00 PM- | Studied Jay Forrester’s contributions to system dynamics, focusing on complex systems, feedback loops, computer simulations, and decision-making.|[Strategy and Innovation – strategy+business](https://www.strategy-business.com/article/05308)|
+|17-OCT-2026 | 12:00 PM- |Identified elderly patients as the primary users of the Doctor App and analyzed their healthcare needs. Defined patient and doctor inputs, processing, and outputs, focusing on appointment booking, medical records, medication reminders, and follow-up management. Focused on developing a simple and accessible healthcare application for elderly patients in rural and semi-urban areas of Maharashtra.|-|
+|16-OCT-2026 | 1:00 PM- 5:00 PM | Studied Jay Forrester’s contributions to system dynamics, focusing on complex systems, feedback loops, computer simulations, and decision-making.|[Strategy and Innovation – strategy+business](https://www.strategy-business.com/article/05308)|
 |15-OCT-2026 | 2:00 PM- 6:00 PM |  Studied David Ogilvy’s communication style, focusing on clear writing, storytelling, concise messaging, and effective professional communication.|[Strategy and Innovation – strategy+business](https://www.strategy-business.com/article/09103)|
 |14-OCT-2026 | 12:00 PM- 5:00 PM|  Started **conducting patient surveys** for the Doctor App. Collected responses from patients to understand their healthcare experiences, problems in accessing doctors, appointment preferences, language preferences, medical record management, and expectations from the Doctor App.|-|
 | 13-OCT-2026 | 12:00 PM- 4:00 PM| Currently conducting surveys with doctors to understand their challenges, appointment management practices, patient record management, consultation processes, and expectations from the proposed Doctor App. |-|
