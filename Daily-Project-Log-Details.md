@@ -6,7 +6,7 @@
 
 | **Logging Date** | **Time** | **Work done** | **References** |
 |---|---|---|---|
-|19-OCT-2026 | 12:00 PM- |Reviewed patient and doctor survey responses to identify requirements and evaluate the proposed Doctor App functionalities, including appointment booking, medical record management, medication reminders, and follow-up management for elderly patients.|-|
+|19-OCT-2026 | 12:00 PM- |Reviewed patient and doctor survey responses to identify requirements and evaluate the proposed Doctor App functionalities, including appointment booking, medical record management, medication reminders, and follow-up management for elderly patients.|[dApp Research Discussion](https://chatgpt.com/share/6ad5d6f7-3c24-83e8-a612-4591bdcb86b5)|
 |17-OCT-2026 | 12:00 PM- 5:00 PM|Identified elderly patients as the primary users of the Doctor App and analyzed their healthcare needs. Defined patient and doctor inputs, processing, and outputs, focusing on appointment booking, medical records, medication reminders, and follow-up management. Focused on developing a simple and accessible healthcare application for elderly patients in rural and semi-urban areas of Maharashtra.|-|
 |16-OCT-2026 | 1:00 PM- 5:00 PM | Studied Jay Forrester’s contributions to system dynamics, focusing on complex systems, feedback loops, computer simulations, and decision-making.|[Strategy and Innovation – strategy+business](https://www.strategy-business.com/article/05308)|
 |15-OCT-2026 | 2:00 PM- 6:00 PM |  Studied David Ogilvy’s communication style, focusing on clear writing, storytelling, concise messaging, and effective professional communication.|[Strategy and Innovation – strategy+business](https://www.strategy-business.com/article/09103)|
