@@ -6,7 +6,8 @@
 
 | **Logging Date** | **Time** | **Work done** | **References** |
 |---|---|---|---|
-|22-OCT-2026 | 12:00 PM- | developing a clickable Doctor App with interactive patient and doctor dashboards, appointment booking, medical records, and elderly-friendly for review.|-|
+|22-OCT-2026 | 12:00 PM- | Creating a doctor app with all doctors and patient dashboards and give all detail overview of project by this website.|[Doctor App – Live Web Application](https://cdae5d55-ebe7-48e2-a6f1-0bbe552c4424-00-on55n41dy69q.sisko.replit.dev/)|
+|22-OCT-2026 | 12:00 PM- 5:00 PM | developing a clickable Doctor App with interactive patient and doctor dashboards, appointment booking, medical records, and elderly-friendly for review.|-|
 |21-OCT-2026 | 12:00 PM- 5:00 PM |Studied the basics of Rust programming, its features, applications, and memory safety.|[YouTube Video ](https://youtu.be/qP7LzZqGh30)|
 |20-OCT-2026 | 12:00 PM- 5:00 PM|Reviewed Doctor App functionalities based on survey findings and identified elderly-friendly design features, including large buttons, readable text, simple navigation, regional language support, and easy appointment booking.|[Google Drive Document](https://drive.google.com/file/d/1YawRzKSysWu2PkFy871MQE4Z2n12Bl3E/view?usp=sharing)|
 |19-OCT-2026 | 12:00 PM- 5:00 PM|Reviewed patient and doctor survey responses to identify requirements and evaluate the proposed Doctor App functionalities, including appointment booking, medical record management, medication reminders, and follow-up management for elderly patients.|[dApp Research Discussion](https://chatgpt.com/share/6ad5d6f7-3c24-83e8-a612-4591bdcb86b5)|
