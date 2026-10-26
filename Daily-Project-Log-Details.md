@@ -6,7 +6,8 @@
 
 | **Logging Date** | **Time** | **Work done** | **References** |
 |---|---|---|---|
-|24-OCT-2026 | 12:00 PM- |Studied database design for the Doctor App, focusing on PostgreSQL, table relationships, patient and doctor records, appointment management, prescriptions, and elderly user requirements.|[Database Research](https://chatgpt.com/share/6adc77ca-8308-83e8-9ec1-cf4403b08cad)|
+|26-OCT-2026 | 12:00 PM- | The PostgreSQL patient database schema for the Doctor App, including patient profiles, contact details, location, language preferences, and emergency contacts, with relationships to user accounts and healthcare records.|-|
+|24-OCT-2026 | 12:00 PM- 5:00 PM |Studied database design for the Doctor App, focusing on PostgreSQL, table relationships, patient and doctor records, appointment management, prescriptions, and elderly user requirements.|[Database Research](https://chatgpt.com/share/6adc77ca-8308-83e8-9ec1-cf4403b08cad)|
 |23-OCT-2026 | 12:00 PM- 5:00 PM| Creating a doctor app with all doctors and patient dashboards and give all detail overview of project by this website.|[Doctor App – Live Web Application](https://cdae5d55-ebe7-48e2-a6f1-0bbe552c4424-00-on55n41dy69q.sisko.replit.dev/)|
 |22-OCT-2026 | 12:00 PM- 5:00 PM | developing a clickable Doctor App with interactive patient and doctor dashboards, appointment booking, medical records, and elderly-friendly for review.|-|
 |21-OCT-2026 | 12:00 PM- 5:00 PM |Studied the basics of Rust programming, its features, applications, and memory safety.|[YouTube Video ](https://youtu.be/qP7LzZqGh30)|
