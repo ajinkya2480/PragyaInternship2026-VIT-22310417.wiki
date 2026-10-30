@@ -6,7 +6,8 @@
 
 | **Logging Date** | **Time** | **Work done** | **References** |
 |---|---|---|---|
-|29-OCT-2026 | 12:00 PM-| Studied the process of connecting the Doctor App frontend with the PostgreSQL database using React and FastAPI. Learned about database configuration,|[Database](https://chatgpt.com/share/6ae301a4-5d4c-83ec-8c8b-7abc0ab8c7cd)|
+|29-OCT-2026 | 10:00 AM- 3:00 PM| completed the review presenting the progress of the Doctor App project, including completed tasks, survey analysis, user requirements, database design, and planned functionalities.|-|
+|29-OCT-2026 | 12:00 PM- 5:00 PM| Studied the process of connecting the Doctor App frontend with the PostgreSQL database using React and FastAPI. Learned about database configuration,|[Database](https://chatgpt.com/share/6ae301a4-5d4c-83ec-8c8b-7abc0ab8c7cd)|
 |28-OCT-2026 | 12:00 PM- 5:00 PM| Studied Doctor App database by identifying related PostgreSQL tables, defining their columns, primary and foreign keys, and establishing relationships for patient and doctor profiles, appointments, medical records, prescriptions, medication reminders, and follow-up management.|[Project Document – Google Docs](https://docs.google.com/document/d/1Lo2x6IuMbW0J6sy2Y1OX2Lc8JKszPfIE/edit)|
 |27-OCT-2026 | 12:00 PM- 5:00 PM| Studied the PostgreSQL database structure for doctors, including professional details, qualifications, specializations, clinic information, consultation fees, and availability. Identified relationships between doctors, patients, appointments, prescriptions, and reviews.|[Doctor database](https://chatgpt.com/share/6ae077f7-8d08-83ee-9b05-15b4f46b64ac)|
 |26-OCT-2026 | 12:00 PM- 5:00 PM| The PostgreSQL patient database schema for the Doctor App, including patient profiles, contact details, location, language preferences, and emergency contacts, with relationships to user accounts and healthcare records.|-|
