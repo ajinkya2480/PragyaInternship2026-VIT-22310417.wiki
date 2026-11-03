@@ -5,7 +5,8 @@
 
 | **Logging Date** | **Time** | **Work done** | **References** |
 |---|---|---|---|
-|2-NOV-2026 | 12:00 AM- | Researching about the Product Requirements Document (PRD) for the Doctor App, covering project objectives, patient and doctor functionalities, database requirements|-|
+|3-NOV-2026 | 12:00 AM-  | Preparing the Product Requirements Document (PRD) for the Doctor App, covering project objectives, patient and doctor functionalities, database requirements and user-friendly features.|-|
+|2-NOV-2026 | 12:00 AM- 5:00 Pm | Researching about the Product Requirements Document (PRD) for the Doctor App, covering project objectives, patient and doctor functionalities, database requirements|-|
 |30-OCT-2026 | 10:00 AM- 3:00 PM| completed the review presenting the progress of the Doctor App project, including completed tasks, survey analysis, user requirements, database design, and planned functionalities.|-|
 |29-OCT-2026 | 12:00 PM- 5:00 PM| Studied the process of connecting the Doctor App frontend with the PostgreSQL database using React and FastAPI. Learned about database configuration,|[Database](https://chatgpt.com/share/6ae301a4-5d4c-83ec-8c8b-7abc0ab8c7cd)|
 |28-OCT-2026 | 12:00 PM- 5:00 PM| Studied Doctor App database by identifying related PostgreSQL tables, defining their columns, primary and foreign keys, and establishing relationships for patient and doctor profiles, appointments, medical records, prescriptions, medication reminders, and follow-up management.|[Project Document – Google Docs](https://docs.google.com/document/d/1Lo2x6IuMbW0J6sy2Y1OX2Lc8JKszPfIE/edit)|
