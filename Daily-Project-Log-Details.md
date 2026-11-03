@@ -1,7 +1,6 @@
 ***ACTIONS FOR AJINKYA FROM SHRIDHAR***
-* Good
-* Watch https://youtu.be/eB4bJqDzsU8, make notes
-* check sigrid cerf contributions 
+* next target using user survey write PRD
+* explore creation of app clickable front end - by lovable, codex, gemini  
 
 
 | **Logging Date** | **Time** | **Work done** | **References** |
