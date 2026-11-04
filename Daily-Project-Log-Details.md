@@ -5,7 +5,7 @@
 
 | **Logging Date** | **Time** | **Work done** | **References** |
 |---|---|---|---|
-|4-NOV-2026 | 12:00 AM-  | Exploring the ai tools  for lickable frontend and Drafting the Product Requirements Document (PRD) for the Doctor App, covering project objectives, functional and non-functional requirements, patient and doctor portals|-|
+|4-NOV-2026 | 12:00 AM-  | Exploring the ai tools  for clickable frontend and Drafting the Product Requirements Document (PRD) for the Doctor App, covering project objectives, functional and non-functional requirements, patient and doctor portals|-|
 |3-NOV-2026 | 12:00 AM- 5:00 PM  | Preparing the Product Requirements Document (PRD) for the Doctor App, covering project objectives, patient and doctor functionalities, database requirements and user-friendly features.|-|
 |2-NOV-2026 | 12:00 AM- 5:00 Pm | Researching about the Product Requirements Document (PRD) for the Doctor App, covering project objectives, patient and doctor functionalities, database requirements|-|
 |30-OCT-2026 | 10:00 AM- 3:00 PM| completed the review presenting the progress of the Doctor App project, including completed tasks, survey analysis, user requirements, database design, and planned functionalities.|-|
