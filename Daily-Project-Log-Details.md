@@ -5,6 +5,7 @@
 
 | **Logging Date** | **Time** | **Work done** | **References** |
 |---|---|---|---|
+|6-NOV-2026 | 12:00 AM- |  Started creating clickable frontend development of the Doctor App using lovable , replit with friendly design.|-|
 |5-NOV-2026 | 12:00 AM- 5:00 PM  |  Started Exploring frontend development of the Doctor App using React and TypeScript, focusing on UI structure, navigation, patient and doctor dashboards, and friendly design.|-|
 |4-NOV-2026 | 12:00 AM- 5:00 PM  | Exploring the ai tools  for clickable frontend and Drafting the Product Requirements Document (PRD) for the Doctor App, covering project objectives, functional and non-functional requirements, patient and doctor portals|-|
 |3-NOV-2026 | 12:00 AM- 5:00 PM  | Preparing the Product Requirements Document (PRD) for the Doctor App, covering project objectives, patient and doctor functionalities, database requirements and user-friendly features.|-|
