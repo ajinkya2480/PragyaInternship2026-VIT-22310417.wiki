@@ -5,6 +5,8 @@
 
 | **Logging Date** | **Time** | **Work done** | **References** |
 |---|---|---|---|
+|17-NOV-2026 | 12:00 AM - 4:00 PM| Updated technical documentation covering frontend development, backend implementation, and PostgreSQL database design. |-|
+|16-NOV-2026 | 12:00 AM - 5:00 PM| Reviewed and organized internship report sections, including project objectives, problem statement, and technologies used. |-|
 |13-NOV-2026 | 12:00 AM- |Preparing  and organized the internship report by reviewing completed tasks, project progress for intership final review |-|
 |7-NOV-2026 | 12:00 AM- 4:00 PM|  Started creating clickable frontend development of the Doctor App using lovable , replit with friendly design.|-|
 |6-NOV-2026 | 12:00 AM- |  Started creating clickable frontend development of the Doctor App using lovable , replit with friendly design.|-|
