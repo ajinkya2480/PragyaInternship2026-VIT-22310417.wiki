@@ -5,6 +5,8 @@
 
 | **Logging Date** | **Time** | **Work done** | **References** |
 |---|---|---|---|
+|19-NOV-2026 | 12:00 AM - 4:00 PM| Completed the final documentation, checked formatting and overall presentation, and prepared the internship report for final submission and review. |-|
+|18-NOV-2026 | 12:00 AM - 4:00 PM| Reviewed the report for errors, updated project progress details, improved explanations, and incorporated necessary corrections. |-|
 |17-NOV-2026 | 12:00 AM - 4:00 PM| Updated technical documentation covering frontend development, backend implementation, and PostgreSQL database design. |-|
 |16-NOV-2026 | 12:00 AM - 5:00 PM| Reviewed and organized internship report sections, including project objectives, problem statement, and technologies used. |-|
 |13-NOV-2026 | 12:00 AM- |Preparing  and organized the internship report by reviewing completed tasks, project progress for intership final review |-|
