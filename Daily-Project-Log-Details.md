@@ -5,6 +5,9 @@
 
 | **Logging Date** | **Time** | **Work done** | **References** |
 |---|---|---|---|
+|23-NOV-2026 | 12:00 AM - 5:00 PM|Developed the patient dashboard with a simple and user-friendly interface. Added navigation options for doctor search, appointment booking, medical records, prescriptions, and profile management. |-|
+|21-NOV-2026 | 12:00 AM - 5:00 PM|Reviewed the existing UI and organized the frontend structure into reusable components, pages, and folders. |-|
+|20-NOV-2026 | 12:00 AM - 5:00 PM|Started frontend development of the Doctor App using React and TypeScript |-|
 |19-NOV-2026 | 12:00 AM - 4:00 PM| Completed the final documentation, checked formatting and overall presentation, and prepared the internship report for final submission and review. |-|
 |18-NOV-2026 | 12:00 AM - 4:00 PM| Reviewed the report for errors, updated project progress details, improved explanations, and incorporated necessary corrections. |-|
 |17-NOV-2026 | 12:00 AM - 4:00 PM| Updated technical documentation covering frontend development, backend implementation, and PostgreSQL database design. |-|
