@@ -5,6 +5,9 @@
 
 | **Logging Date** | **Time** | **Work done** | **References** |
 |---|---|---|---|
+|3-DEC-2026 | 12:00 pM - 4:00 PM|Worked on backend APIs for medical records, consultations, prescriptions, and medicine reminders.|-|
+|2-DEC-2026 | 12:00 pM - 4:00 PM|Implemented doctor management and appointment-related APIs. Worked on retrieving doctor details, displaying doctor availability, appointment booking, and managing appointment status.|-|
+|1-DEC-2026 | 12:00 pM - 4:00 PM|Implemented doctor management and appointment-related APIs. Worked on retrieving doctor details, displaying doctor availability, appointment booking, and managing appointment status.|-|
 |30-NOV-2026 | 12:00 pM - 4:00 PM|Worked on patient and doctor registration, login functionality, password hashing, and role-based access for different users.|-|
 |28-NOV-2026 | 12:00 pM - 4:00 PM|Developed authentication and user management APIs.|-|
 |27-NOV-2026 | 12:00 pM - 4:00 PM|Started backend development using Python FastAPI. Set up the backend project structure and organized API routes, models, schemas, and database configuration for the Doctor App.|-|
